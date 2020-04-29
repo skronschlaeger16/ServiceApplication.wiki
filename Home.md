@@ -1,4 +1,4 @@
-### Angular Projekt: Sebastian Kronschläger, Lukas Humer, Florian Eggetsberger, Oliver Doppelbauer
+## Angular Projekt: Sebastian Kronschläger, Lukas Humer, Florian Eggetsberger, Oliver Doppelbauer
 
 Backend https://github.com/skronschlaeger16/ServiceBackend.git
 
